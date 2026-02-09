@@ -84,9 +84,9 @@ export function CartDrawer() {
                     className="text-center"
                   >
                     <p className="font-serif text-2xl text-foreground">Order Placed!</p>
-                    <p className="mt-2 flex items-center gap-2 text-sm text-muted-foreground">
-                      <PartyPopper className="h-4 w-4 text-secondary" />
-                      Demo order — enjoy the experience
+                    <p className="mt-2 flex text-center gap-2 text-sm text-muted-foreground">
+                      {/* <PartyPopper className="h-4 w-4 text-secondary" /> */}
+                      {/* Demo order — enjoy the experience */}
                     </p>
                   </motion.div>
                 </motion.div>
@@ -163,11 +163,8 @@ export function CartDrawer() {
                   onClick={handlePlaceOrder}
                   className="w-full rounded-sm bg-secondary py-3 text-sm tracking-widest text-secondary-foreground uppercase transition-all duration-300 hover:bg-secondary/90"
                 >
-                  Place Order (Demo)
+                  Place Order
                 </button>
-                <p className="mt-2 text-center text-[10px] tracking-wider text-muted-foreground uppercase">
-                  This is a demo — no real charges
-                </p>
               </div>
             )}
           </motion.div>
