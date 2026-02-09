@@ -7,9 +7,9 @@ import Image from "next/image"
 
 const heroImages = [
   { src: "/images/hero.jpg", alt: "Coconut Lounge interior" },
-  { src: "/images/cocktail-1.jpg", alt: "Signature Cocktails" },
-  { src: "/images/food-1.jpg", alt: "Culinary Delights" },
-  { src: "/images/event-1.jpg", alt: "Nightlife Events" },
+  { src: "/images/about.jpg", alt: "Signature Cocktails" },
+  { src: "/images/gallery-5.jpg", alt: "Culinary Delights" },
+  { src: "/images/gallery-1.jpg", alt: "Nightlife Events" },
 ]
 
 export function HeroSection() {
