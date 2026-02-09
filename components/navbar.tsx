@@ -13,7 +13,7 @@ const navLinks = [
   { label: "About", href: "/about" },
   { label: "Menu", href: "/menu" },
   { label: "Drinks", href: "/drinks" },
-  { label: "Events", href: "/events" },
+  // { label: "Events", href: "/events" },
   { label: "Gallery", href: "/gallery" },
   { label: "Reservations", href: "/reservations" },
   { label: "Contact", href: "/contact" },
